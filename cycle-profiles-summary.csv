@@ -1,0 +1,14 @@
+INTRODUCTION,,,
+Aggregate cycle statistics for the analyzed codebase.,,,
+,,,
+METHOD_NOTE,,,
+Ranking uses D, then C, then M (descending).,
+,,,
+RESULTS,,,
+metric,value,definition,interpretation
+total_cycles_found,5000,Cycles found during extraction.,Total cycles detected.
+exported_cycles,100,Cycles written to detailed CSV.,Top N export count.
+avg_node_count,38.018,Average classes per cycle.,Mean cycle size.
+max_cross_domain_D,10,Maximum D across all cycles.,Widest package span.
+max_fan_in_C,1870,Maximum C across all cycles.,Highest external fan-in.
+max_magnitude_M,205,Maximum M across all cycles.,Highest internal density.

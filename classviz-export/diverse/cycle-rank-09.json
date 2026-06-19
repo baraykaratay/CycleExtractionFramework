@@ -1,0 +1,4306 @@
+{
+  "properties": {
+    "schemaVersion": "1.0.0",
+    "title": "Diverse sample #9",
+    "source": "CycleExtractionFramework",
+    "exportKind": "diverse",
+    "globalRank": 1145,
+    "exportSetRank": 9,
+    "exportSetSize": 9,
+    "diversifiedRank": 9,
+    "totalCyclesExtracted": 5000,
+    "sizeClass": "large",
+    "sizeBandLower": 29,
+    "sizeBandUpper": 37,
+    "sizeBandMin": 22,
+    "sizeBandMax": 45,
+    "rankingRule": "Sorted by D, then C, then M.",
+    "metricGlossaryD": "Packages spanned by the cycle.",
+    "metricGlossaryC": "External fan-in into cycle classes.",
+    "metricGlossaryM": "Internal tangling (edges − nodes + 1).",
+    "sizeBandSummary": "Small ≤ 29 classes, Medium 30–37, Large > 37",
+    "severitySnapshot": "Originally #1145 in D/C/M ordering; diverse pick #9 of 9.",
+    "breakImpactSummary": "Removing Project → ResourceFactory drops M by 1 (141 → 140).",
+    "diverseSetLegend": "These cycles compare different scales, not the top cycles by severity.",
+    "crossDomainD": 8,
+    "fanInC": 1838,
+    "magnitudeM": 141,
+    "nodeCount": 38,
+    "classNodeCount": 38,
+    "containerNodeCount": 11,
+    "totalNodeCountRendered": 49,
+    "packageCount": 8,
+    "packagesInCycle": ["org.apache.tools.ant", "org.apache.tools.ant.helper", "org.apache.tools.ant.taskdefs", "org.apache.tools.ant.taskdefs.condition", "org.apache.tools.ant.types", "org.apache.tools.ant.types.selectors", "org.apache.tools.ant.types.selectors.modifiedselector", "org.apache.tools.ant.util"],
+    "cyclePath": ["org.apache.tools.ant.AntClassLoader", "org.apache.tools.ant.SubBuildListener", "org.apache.tools.ant.BuildListener", "org.apache.tools.ant.BuildEvent", "org.apache.tools.ant.Project", "org.apache.tools.ant.types.ResourceFactory", "org.apache.tools.ant.types.Resource", "org.apache.tools.ant.types.DataType", "org.apache.tools.ant.ProjectComponent", "org.apache.tools.ant.Location", "org.apache.tools.ant.util.FileUtils", "org.apache.tools.ant.types.FilterSetCollection", "org.apache.tools.ant.types.FilterSet", "org.apache.tools.ant.types.PropertySet", "org.apache.tools.ant.types.Mapper", "org.apache.tools.ant.types.Path", "org.apache.tools.ant.types.FileSet", "org.apache.tools.ant.types.AbstractFileSet", "org.apache.tools.ant.types.selectors.SelectorContainer", "org.apache.tools.ant.types.selectors.SelectSelector", "org.apache.tools.ant.types.selectors.BaseSelectorContainer", "org.apache.tools.ant.types.selectors.modifiedselector.ModifiedSelector", "org.apache.tools.ant.IntrospectionHelper", "org.apache.tools.ant.Task", "org.apache.tools.ant.Target", "org.apache.tools.ant.taskdefs.condition.And", "org.apache.tools.ant.taskdefs.condition.ConditionBase", "org.apache.tools.ant.taskdefs.condition.Http", "org.apache.tools.ant.taskdefs.Get", "org.apache.tools.ant.Main", "org.apache.tools.ant.ProjectHelperRepository", "org.apache.tools.ant.helper.ProjectHelper2", "org.apache.tools.ant.UnknownElement", "org.apache.tools.ant.ComponentHelper", "org.apache.tools.ant.taskdefs.Typedef", "org.apache.tools.ant.taskdefs.Definer", "org.apache.tools.ant.taskdefs.DefBase", "org.apache.tools.ant.util.ClasspathUtils"],
+    "cyclePathLength": 38,
+    "cyclePathEdgeCount": 38,
+    "internalDependencyCount": 178,
+    "topCrossingPackages": ["org.apache.tools.ant.types -> org.apache.tools.ant (16)", "org.apache.tools.ant.taskdefs -> org.apache.tools.ant (14)", "org.apache.tools.ant -> org.apache.tools.ant.types (8)", "org.apache.tools.ant.types.selectors.modifiedselector -> org.apache.tools.ant (6)", "org.apache.tools.ant -> org.apache.tools.ant.util (5)"],
+    "highestFanInNodes": ["org.apache.tools.ant.Project (394)", "org.apache.tools.ant.ProjectComponent (318)", "org.apache.tools.ant.Task (237)", "org.apache.tools.ant.Location (150)", "org.apache.tools.ant.util.FileUtils (138)"],
+    "baselineSeverity": {"crossDomainD": 8, "fanInC": 1838, "magnitudeM": 141},
+    "breakCandidates": [{"rank": 1, "source": "org.apache.tools.ant.Project", "target": "org.apache.tools.ant.types.ResourceFactory", "sourceSimpleName": "Project", "targetSimpleName": "ResourceFactory", "cyclePathIndex": 4, "crossPackage": true, "breakEdgeLabel": "break_rank_1", "baselineSeverity": {"crossDomainD": 8, "fanInC": 1838, "magnitudeM": 141}, "remainingSeverity": {"crossDomainD": 8, "fanInC": 1838, "magnitudeM": 140}, "description": "Break rank 1: delete cycle_path edge Project -> ResourceFactory. Remaining severity D=8 C=1838 M=140 (baseline D=8 C=1838 M=141)."}, {"rank": 2, "source": "org.apache.tools.ant.types.DataType", "target": "org.apache.tools.ant.ProjectComponent", "sourceSimpleName": "DataType", "targetSimpleName": "ProjectComponent", "cyclePathIndex": 7, "crossPackage": true, "breakEdgeLabel": "break_rank_2", "baselineSeverity": {"crossDomainD": 8, "fanInC": 1838, "magnitudeM": 141}, "remainingSeverity": {"crossDomainD": 8, "fanInC": 1838, "magnitudeM": 140}, "description": "Break rank 2: delete cycle_path edge DataType -> ProjectComponent. Remaining severity D=8 C=1838 M=140 (baseline D=8 C=1838 M=141)."}, {"rank": 3, "source": "org.apache.tools.ant.Location", "target": "org.apache.tools.ant.util.FileUtils", "sourceSimpleName": "Location", "targetSimpleName": "FileUtils", "cyclePathIndex": 9, "crossPackage": true, "breakEdgeLabel": "break_rank_3", "baselineSeverity": {"crossDomainD": 8, "fanInC": 1838, "magnitudeM": 141}, "remainingSeverity": {"crossDomainD": 8, "fanInC": 1838, "magnitudeM": 140}, "description": "Break rank 3: delete cycle_path edge Location -> FileUtils. Remaining severity D=8 C=1838 M=140 (baseline D=8 C=1838 M=141)."}],
+    "breakCandidateRankingNote": "Top 3 cycle_path edges whose deletion leaves the lowest remaining severity (D, then C, then M). Same types remain; one cycle_path dependency is removed from the internal subgraph.",
+    "visualizationHint": "Cycle loop: Edges tab -> enable cycle_path only (arrows show dependency direction along the loop). Break suggestions: enable break_rank_1, break_rank_2, or break_rank_3 one at a time.",
+    "cyclePathStepLabelLegend": "Edge numbers = step order on the cycle (1…38)."
+  },
+  "elements": {
+    "nodes": [
+      {
+        "data": {
+          "id": "org",
+          "labels": ["Container"],
+          "properties": {
+            "qualifiedName": "org",
+            "simpleName": "org",
+            "name": "org",
+            "kind": "package",
+            "metaSrc": "cycle-extraction"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache",
+          "labels": ["Container"],
+          "properties": {
+            "qualifiedName": "org.apache",
+            "simpleName": "apache",
+            "name": "apache",
+            "kind": "package",
+            "metaSrc": "cycle-extraction",
+            "parentPackage": "org"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools",
+          "labels": ["Container"],
+          "properties": {
+            "qualifiedName": "org.apache.tools",
+            "simpleName": "tools",
+            "name": "tools",
+            "kind": "package",
+            "metaSrc": "cycle-extraction",
+            "parentPackage": "org.apache"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant",
+          "labels": ["Container"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant",
+            "simpleName": "ant",
+            "name": "ant",
+            "kind": "package",
+            "metaSrc": "cycle-extraction",
+            "parentPackage": "org.apache.tools"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.AntClassLoader",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.AntClassLoader",
+            "simpleName": "AntClassLoader",
+            "name": "AntClassLoader",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 0,
+            "package": "org.apache.tools.ant"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.BuildEvent",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.BuildEvent",
+            "simpleName": "BuildEvent",
+            "name": "BuildEvent",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 3,
+            "package": "org.apache.tools.ant"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.BuildListener",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.BuildListener",
+            "simpleName": "BuildListener",
+            "name": "BuildListener",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 2,
+            "package": "org.apache.tools.ant"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.ComponentHelper",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.ComponentHelper",
+            "simpleName": "ComponentHelper",
+            "name": "ComponentHelper",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 33,
+            "package": "org.apache.tools.ant"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.IntrospectionHelper",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.IntrospectionHelper",
+            "simpleName": "IntrospectionHelper",
+            "name": "IntrospectionHelper",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 22,
+            "package": "org.apache.tools.ant"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.Location",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.Location",
+            "simpleName": "Location",
+            "name": "Location",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 9,
+            "package": "org.apache.tools.ant"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.Main",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.Main",
+            "simpleName": "Main",
+            "name": "Main",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 29,
+            "package": "org.apache.tools.ant"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.Project",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.Project",
+            "simpleName": "Project",
+            "name": "Project",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 4,
+            "package": "org.apache.tools.ant"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.ProjectComponent",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.ProjectComponent",
+            "simpleName": "ProjectComponent",
+            "name": "ProjectComponent",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 8,
+            "package": "org.apache.tools.ant"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.ProjectHelperRepository",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.ProjectHelperRepository",
+            "simpleName": "ProjectHelperRepository",
+            "name": "ProjectHelperRepository",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 30,
+            "package": "org.apache.tools.ant"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.SubBuildListener",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.SubBuildListener",
+            "simpleName": "SubBuildListener",
+            "name": "SubBuildListener",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 1,
+            "package": "org.apache.tools.ant"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.Target",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.Target",
+            "simpleName": "Target",
+            "name": "Target",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 24,
+            "package": "org.apache.tools.ant"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.Task",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.Task",
+            "simpleName": "Task",
+            "name": "Task",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 23,
+            "package": "org.apache.tools.ant"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.UnknownElement",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.UnknownElement",
+            "simpleName": "UnknownElement",
+            "name": "UnknownElement",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 32,
+            "package": "org.apache.tools.ant"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.helper",
+          "labels": ["Container"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.helper",
+            "simpleName": "helper",
+            "name": "helper",
+            "kind": "package",
+            "metaSrc": "cycle-extraction",
+            "parentPackage": "org.apache.tools.ant"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.helper.ProjectHelper2",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.helper.ProjectHelper2",
+            "simpleName": "ProjectHelper2",
+            "name": "ProjectHelper2",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 31,
+            "package": "org.apache.tools.ant.helper"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.taskdefs",
+          "labels": ["Container"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.taskdefs",
+            "simpleName": "taskdefs",
+            "name": "taskdefs",
+            "kind": "package",
+            "metaSrc": "cycle-extraction",
+            "parentPackage": "org.apache.tools.ant"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.taskdefs.DefBase",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.taskdefs.DefBase",
+            "simpleName": "DefBase",
+            "name": "DefBase",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 36,
+            "package": "org.apache.tools.ant.taskdefs"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.taskdefs.Definer",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.taskdefs.Definer",
+            "simpleName": "Definer",
+            "name": "Definer",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 35,
+            "package": "org.apache.tools.ant.taskdefs"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.taskdefs.Get",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.taskdefs.Get",
+            "simpleName": "Get",
+            "name": "Get",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 28,
+            "package": "org.apache.tools.ant.taskdefs"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.taskdefs.Typedef",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.taskdefs.Typedef",
+            "simpleName": "Typedef",
+            "name": "Typedef",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 34,
+            "package": "org.apache.tools.ant.taskdefs"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.taskdefs.condition",
+          "labels": ["Container"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.taskdefs.condition",
+            "simpleName": "condition",
+            "name": "condition",
+            "kind": "package",
+            "metaSrc": "cycle-extraction",
+            "parentPackage": "org.apache.tools.ant.taskdefs"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.taskdefs.condition.And",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.taskdefs.condition.And",
+            "simpleName": "And",
+            "name": "And",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 25,
+            "package": "org.apache.tools.ant.taskdefs.condition"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.taskdefs.condition.ConditionBase",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.taskdefs.condition.ConditionBase",
+            "simpleName": "ConditionBase",
+            "name": "ConditionBase",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 26,
+            "package": "org.apache.tools.ant.taskdefs.condition"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.taskdefs.condition.Http",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.taskdefs.condition.Http",
+            "simpleName": "Http",
+            "name": "Http",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 27,
+            "package": "org.apache.tools.ant.taskdefs.condition"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.types",
+          "labels": ["Container"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.types",
+            "simpleName": "types",
+            "name": "types",
+            "kind": "package",
+            "metaSrc": "cycle-extraction",
+            "parentPackage": "org.apache.tools.ant"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.types.AbstractFileSet",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.types.AbstractFileSet",
+            "simpleName": "AbstractFileSet",
+            "name": "AbstractFileSet",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 17,
+            "package": "org.apache.tools.ant.types"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.types.DataType",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.types.DataType",
+            "simpleName": "DataType",
+            "name": "DataType",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 7,
+            "package": "org.apache.tools.ant.types"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.types.FileSet",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.types.FileSet",
+            "simpleName": "FileSet",
+            "name": "FileSet",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 16,
+            "package": "org.apache.tools.ant.types"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.types.FilterSet",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.types.FilterSet",
+            "simpleName": "FilterSet",
+            "name": "FilterSet",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 12,
+            "package": "org.apache.tools.ant.types"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.types.FilterSetCollection",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.types.FilterSetCollection",
+            "simpleName": "FilterSetCollection",
+            "name": "FilterSetCollection",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 11,
+            "package": "org.apache.tools.ant.types"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.types.Mapper",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.types.Mapper",
+            "simpleName": "Mapper",
+            "name": "Mapper",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 14,
+            "package": "org.apache.tools.ant.types"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.types.Path",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.types.Path",
+            "simpleName": "Path",
+            "name": "Path",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 15,
+            "package": "org.apache.tools.ant.types"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.types.PropertySet",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.types.PropertySet",
+            "simpleName": "PropertySet",
+            "name": "PropertySet",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 13,
+            "package": "org.apache.tools.ant.types"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.types.Resource",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.types.Resource",
+            "simpleName": "Resource",
+            "name": "Resource",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 6,
+            "package": "org.apache.tools.ant.types"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.types.ResourceFactory",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.types.ResourceFactory",
+            "simpleName": "ResourceFactory",
+            "name": "ResourceFactory",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 5,
+            "package": "org.apache.tools.ant.types"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.types.selectors",
+          "labels": ["Container"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.types.selectors",
+            "simpleName": "selectors",
+            "name": "selectors",
+            "kind": "package",
+            "metaSrc": "cycle-extraction",
+            "parentPackage": "org.apache.tools.ant.types"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.types.selectors.BaseSelectorContainer",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.types.selectors.BaseSelectorContainer",
+            "simpleName": "BaseSelectorContainer",
+            "name": "BaseSelectorContainer",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 20,
+            "package": "org.apache.tools.ant.types.selectors"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.types.selectors.SelectSelector",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.types.selectors.SelectSelector",
+            "simpleName": "SelectSelector",
+            "name": "SelectSelector",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 19,
+            "package": "org.apache.tools.ant.types.selectors"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.types.selectors.SelectorContainer",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.types.selectors.SelectorContainer",
+            "simpleName": "SelectorContainer",
+            "name": "SelectorContainer",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 18,
+            "package": "org.apache.tools.ant.types.selectors"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.types.selectors.modifiedselector",
+          "labels": ["Container"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.types.selectors.modifiedselector",
+            "simpleName": "modifiedselector",
+            "name": "modifiedselector",
+            "kind": "package",
+            "metaSrc": "cycle-extraction",
+            "parentPackage": "org.apache.tools.ant.types.selectors"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.types.selectors.modifiedselector.ModifiedSelector",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.types.selectors.modifiedselector.ModifiedSelector",
+            "simpleName": "ModifiedSelector",
+            "name": "ModifiedSelector",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 21,
+            "package": "org.apache.tools.ant.types.selectors.modifiedselector"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.util",
+          "labels": ["Container"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.util",
+            "simpleName": "util",
+            "name": "util",
+            "kind": "package",
+            "metaSrc": "cycle-extraction",
+            "parentPackage": "org.apache.tools.ant"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.util.ClasspathUtils",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.util.ClasspathUtils",
+            "simpleName": "ClasspathUtils",
+            "name": "ClasspathUtils",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 37,
+            "package": "org.apache.tools.ant.util"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "org.apache.tools.ant.util.FileUtils",
+          "labels": ["Structure"],
+          "properties": {
+            "qualifiedName": "org.apache.tools.ant.util.FileUtils",
+            "simpleName": "FileUtils",
+            "name": "FileUtils",
+            "kind": "class",
+            "metaSrc": "cycle-extraction",
+            "inCycle": true,
+            "onCyclePath": true,
+            "cyclePathOrder": 10,
+            "package": "org.apache.tools.ant.util"
+          }
+        }
+      }
+    ],
+    "edges": [
+      {
+        "data": {
+          "id": "cycle-1145-calls-0",
+          "source": "org.apache.tools.ant.SubBuildListener",
+          "target": "org.apache.tools.ant.BuildListener",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 1,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "2"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-1",
+          "source": "org.apache.tools.ant.SubBuildListener",
+          "target": "org.apache.tools.ant.BuildEvent",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-2",
+          "source": "org.apache.tools.ant.types.Mapper",
+          "target": "org.apache.tools.ant.types.DataType",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-3",
+          "source": "org.apache.tools.ant.types.Mapper",
+          "target": "org.apache.tools.ant.types.Path",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 14,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "15"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-4",
+          "source": "org.apache.tools.ant.types.Mapper",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-5",
+          "source": "org.apache.tools.ant.types.Mapper",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-6",
+          "source": "org.apache.tools.ant.types.Mapper",
+          "target": "org.apache.tools.ant.AntClassLoader",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-7",
+          "source": "org.apache.tools.ant.AntClassLoader",
+          "target": "org.apache.tools.ant.SubBuildListener",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 0,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "1"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-8",
+          "source": "org.apache.tools.ant.AntClassLoader",
+          "target": "org.apache.tools.ant.util.FileUtils",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-9",
+          "source": "org.apache.tools.ant.AntClassLoader",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-10",
+          "source": "org.apache.tools.ant.AntClassLoader",
+          "target": "org.apache.tools.ant.types.Path",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-11",
+          "source": "org.apache.tools.ant.AntClassLoader",
+          "target": "org.apache.tools.ant.BuildListener",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-12",
+          "source": "org.apache.tools.ant.AntClassLoader",
+          "target": "org.apache.tools.ant.BuildEvent",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-13",
+          "source": "org.apache.tools.ant.Task",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-14",
+          "source": "org.apache.tools.ant.Task",
+          "target": "org.apache.tools.ant.Target",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 23,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "24"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-15",
+          "source": "org.apache.tools.ant.Task",
+          "target": "org.apache.tools.ant.UnknownElement",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-16",
+          "source": "org.apache.tools.ant.Task",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-17",
+          "source": "org.apache.tools.ant.Task",
+          "target": "org.apache.tools.ant.Location",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-18",
+          "source": "org.apache.tools.ant.Location",
+          "target": "org.apache.tools.ant.util.FileUtils",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": true,
+            "cyclePathIndex": 9,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "10"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-19",
+          "source": "org.apache.tools.ant.types.FilterSetCollection",
+          "target": "org.apache.tools.ant.types.FilterSet",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 11,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "12"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-20",
+          "source": "org.apache.tools.ant.util.ClasspathUtils",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-21",
+          "source": "org.apache.tools.ant.util.ClasspathUtils",
+          "target": "org.apache.tools.ant.types.Path",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-22",
+          "source": "org.apache.tools.ant.util.ClasspathUtils",
+          "target": "org.apache.tools.ant.AntClassLoader",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": true,
+            "cyclePathIndex": 37,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "38"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-23",
+          "source": "org.apache.tools.ant.util.ClasspathUtils",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-24",
+          "source": "org.apache.tools.ant.types.Path",
+          "target": "org.apache.tools.ant.types.DataType",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-25",
+          "source": "org.apache.tools.ant.types.Path",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-26",
+          "source": "org.apache.tools.ant.types.Path",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-27",
+          "source": "org.apache.tools.ant.types.Path",
+          "target": "org.apache.tools.ant.types.FileSet",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 15,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "16"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-28",
+          "source": "org.apache.tools.ant.types.Path",
+          "target": "org.apache.tools.ant.util.FileUtils",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-29",
+          "source": "org.apache.tools.ant.types.Path",
+          "target": "org.apache.tools.ant.types.AbstractFileSet",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-30",
+          "source": "org.apache.tools.ant.types.Path",
+          "target": "org.apache.tools.ant.types.Resource",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-31",
+          "source": "org.apache.tools.ant.taskdefs.condition.And",
+          "target": "org.apache.tools.ant.taskdefs.condition.ConditionBase",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 25,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "26"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-32",
+          "source": "org.apache.tools.ant.types.FilterSet",
+          "target": "org.apache.tools.ant.types.DataType",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-33",
+          "source": "org.apache.tools.ant.types.FilterSet",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-34",
+          "source": "org.apache.tools.ant.types.FilterSet",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-35",
+          "source": "org.apache.tools.ant.types.FilterSet",
+          "target": "org.apache.tools.ant.types.PropertySet",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 12,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "13"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-36",
+          "source": "org.apache.tools.ant.types.selectors.modifiedselector.ModifiedSelector",
+          "target": "org.apache.tools.ant.BuildListener",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-37",
+          "source": "org.apache.tools.ant.types.selectors.modifiedselector.ModifiedSelector",
+          "target": "org.apache.tools.ant.types.Path",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-38",
+          "source": "org.apache.tools.ant.types.selectors.modifiedselector.ModifiedSelector",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-39",
+          "source": "org.apache.tools.ant.types.selectors.modifiedselector.ModifiedSelector",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-40",
+          "source": "org.apache.tools.ant.types.selectors.modifiedselector.ModifiedSelector",
+          "target": "org.apache.tools.ant.types.Resource",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-41",
+          "source": "org.apache.tools.ant.types.selectors.modifiedselector.ModifiedSelector",
+          "target": "org.apache.tools.ant.util.FileUtils",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-42",
+          "source": "org.apache.tools.ant.types.selectors.modifiedselector.ModifiedSelector",
+          "target": "org.apache.tools.ant.AntClassLoader",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-43",
+          "source": "org.apache.tools.ant.types.selectors.modifiedselector.ModifiedSelector",
+          "target": "org.apache.tools.ant.IntrospectionHelper",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": true,
+            "cyclePathIndex": 21,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "22"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-44",
+          "source": "org.apache.tools.ant.types.selectors.modifiedselector.ModifiedSelector",
+          "target": "org.apache.tools.ant.BuildEvent",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-45",
+          "source": "org.apache.tools.ant.IntrospectionHelper",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-46",
+          "source": "org.apache.tools.ant.IntrospectionHelper",
+          "target": "org.apache.tools.ant.Task",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 22,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "23"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-47",
+          "source": "org.apache.tools.ant.IntrospectionHelper",
+          "target": "org.apache.tools.ant.types.Resource",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-48",
+          "source": "org.apache.tools.ant.IntrospectionHelper",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-49",
+          "source": "org.apache.tools.ant.IntrospectionHelper",
+          "target": "org.apache.tools.ant.Location",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-50",
+          "source": "org.apache.tools.ant.IntrospectionHelper",
+          "target": "org.apache.tools.ant.UnknownElement",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-51",
+          "source": "org.apache.tools.ant.IntrospectionHelper",
+          "target": "org.apache.tools.ant.ComponentHelper",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-52",
+          "source": "org.apache.tools.ant.taskdefs.condition.ConditionBase",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-53",
+          "source": "org.apache.tools.ant.taskdefs.condition.ConditionBase",
+          "target": "org.apache.tools.ant.taskdefs.condition.And",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-54",
+          "source": "org.apache.tools.ant.taskdefs.condition.ConditionBase",
+          "target": "org.apache.tools.ant.taskdefs.condition.Http",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 26,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "27"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-55",
+          "source": "org.apache.tools.ant.types.selectors.SelectorContainer",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-56",
+          "source": "org.apache.tools.ant.types.selectors.SelectorContainer",
+          "target": "org.apache.tools.ant.types.selectors.SelectSelector",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 18,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "19"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-57",
+          "source": "org.apache.tools.ant.types.selectors.SelectorContainer",
+          "target": "org.apache.tools.ant.types.selectors.modifiedselector.ModifiedSelector",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-58",
+          "source": "org.apache.tools.ant.types.FileSet",
+          "target": "org.apache.tools.ant.types.AbstractFileSet",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 16,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "17"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-59",
+          "source": "org.apache.tools.ant.types.FileSet",
+          "target": "org.apache.tools.ant.types.DataType",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-60",
+          "source": "org.apache.tools.ant.types.FileSet",
+          "target": "org.apache.tools.ant.types.Resource",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-61",
+          "source": "org.apache.tools.ant.types.FileSet",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-62",
+          "source": "org.apache.tools.ant.types.FileSet",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-63",
+          "source": "org.apache.tools.ant.Project",
+          "target": "org.apache.tools.ant.types.ResourceFactory",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": true,
+            "cyclePathIndex": 4,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "5"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-64",
+          "source": "org.apache.tools.ant.Project",
+          "target": "org.apache.tools.ant.types.FilterSet",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-65",
+          "source": "org.apache.tools.ant.Project",
+          "target": "org.apache.tools.ant.util.FileUtils",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-66",
+          "source": "org.apache.tools.ant.Project",
+          "target": "org.apache.tools.ant.Target",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-67",
+          "source": "org.apache.tools.ant.Project",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-68",
+          "source": "org.apache.tools.ant.Project",
+          "target": "org.apache.tools.ant.types.FilterSetCollection",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-69",
+          "source": "org.apache.tools.ant.Project",
+          "target": "org.apache.tools.ant.BuildListener",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-70",
+          "source": "org.apache.tools.ant.Project",
+          "target": "org.apache.tools.ant.Task",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-71",
+          "source": "org.apache.tools.ant.Project",
+          "target": "org.apache.tools.ant.ComponentHelper",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-72",
+          "source": "org.apache.tools.ant.Project",
+          "target": "org.apache.tools.ant.Main",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-73",
+          "source": "org.apache.tools.ant.Project",
+          "target": "org.apache.tools.ant.AntClassLoader",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-74",
+          "source": "org.apache.tools.ant.Project",
+          "target": "org.apache.tools.ant.types.Path",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-75",
+          "source": "org.apache.tools.ant.Project",
+          "target": "org.apache.tools.ant.UnknownElement",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-76",
+          "source": "org.apache.tools.ant.Project",
+          "target": "org.apache.tools.ant.BuildEvent",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-77",
+          "source": "org.apache.tools.ant.Project",
+          "target": "org.apache.tools.ant.IntrospectionHelper",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-78",
+          "source": "org.apache.tools.ant.Project",
+          "target": "org.apache.tools.ant.SubBuildListener",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-79",
+          "source": "org.apache.tools.ant.Project",
+          "target": "org.apache.tools.ant.types.Resource",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-80",
+          "source": "org.apache.tools.ant.Main",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-81",
+          "source": "org.apache.tools.ant.Main",
+          "target": "org.apache.tools.ant.util.FileUtils",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-82",
+          "source": "org.apache.tools.ant.Main",
+          "target": "org.apache.tools.ant.ProjectHelperRepository",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 29,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "30"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-83",
+          "source": "org.apache.tools.ant.Main",
+          "target": "org.apache.tools.ant.BuildListener",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-84",
+          "source": "org.apache.tools.ant.Main",
+          "target": "org.apache.tools.ant.util.ClasspathUtils",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-85",
+          "source": "org.apache.tools.ant.Main",
+          "target": "org.apache.tools.ant.Target",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-86",
+          "source": "org.apache.tools.ant.Main",
+          "target": "org.apache.tools.ant.Location",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-87",
+          "source": "org.apache.tools.ant.ProjectComponent",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-88",
+          "source": "org.apache.tools.ant.ProjectComponent",
+          "target": "org.apache.tools.ant.Location",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 8,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "9"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-89",
+          "source": "org.apache.tools.ant.types.DataType",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": true,
+            "cyclePathIndex": 7,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "8"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-90",
+          "source": "org.apache.tools.ant.types.DataType",
+          "target": "org.apache.tools.ant.ComponentHelper",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-91",
+          "source": "org.apache.tools.ant.types.DataType",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-92",
+          "source": "org.apache.tools.ant.util.FileUtils",
+          "target": "org.apache.tools.ant.types.FilterSetCollection",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": true,
+            "cyclePathIndex": 10,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "11"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-93",
+          "source": "org.apache.tools.ant.util.FileUtils",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-94",
+          "source": "org.apache.tools.ant.util.FileUtils",
+          "target": "org.apache.tools.ant.types.Resource",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-95",
+          "source": "org.apache.tools.ant.types.Resource",
+          "target": "org.apache.tools.ant.types.DataType",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 6,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "7"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-96",
+          "source": "org.apache.tools.ant.ComponentHelper",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-97",
+          "source": "org.apache.tools.ant.ComponentHelper",
+          "target": "org.apache.tools.ant.UnknownElement",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-98",
+          "source": "org.apache.tools.ant.ComponentHelper",
+          "target": "org.apache.tools.ant.Task",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-99",
+          "source": "org.apache.tools.ant.ComponentHelper",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-100",
+          "source": "org.apache.tools.ant.ComponentHelper",
+          "target": "org.apache.tools.ant.Location",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-101",
+          "source": "org.apache.tools.ant.ComponentHelper",
+          "target": "org.apache.tools.ant.Target",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-102",
+          "source": "org.apache.tools.ant.ComponentHelper",
+          "target": "org.apache.tools.ant.taskdefs.Typedef",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": true,
+            "cyclePathIndex": 33,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "34"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-103",
+          "source": "org.apache.tools.ant.ComponentHelper",
+          "target": "org.apache.tools.ant.taskdefs.DefBase",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-104",
+          "source": "org.apache.tools.ant.ComponentHelper",
+          "target": "org.apache.tools.ant.taskdefs.Definer",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-105",
+          "source": "org.apache.tools.ant.BuildListener",
+          "target": "org.apache.tools.ant.BuildEvent",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 2,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "3"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-106",
+          "source": "org.apache.tools.ant.BuildEvent",
+          "target": "org.apache.tools.ant.Project",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 3,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "4"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-107",
+          "source": "org.apache.tools.ant.BuildEvent",
+          "target": "org.apache.tools.ant.Target",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-108",
+          "source": "org.apache.tools.ant.BuildEvent",
+          "target": "org.apache.tools.ant.Task",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-109",
+          "source": "org.apache.tools.ant.BuildEvent",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-110",
+          "source": "org.apache.tools.ant.taskdefs.Definer",
+          "target": "org.apache.tools.ant.taskdefs.DefBase",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 35,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "36"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-111",
+          "source": "org.apache.tools.ant.taskdefs.Definer",
+          "target": "org.apache.tools.ant.Location",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-112",
+          "source": "org.apache.tools.ant.taskdefs.Definer",
+          "target": "org.apache.tools.ant.Task",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-113",
+          "source": "org.apache.tools.ant.taskdefs.Definer",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-114",
+          "source": "org.apache.tools.ant.taskdefs.Definer",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-115",
+          "source": "org.apache.tools.ant.taskdefs.Definer",
+          "target": "org.apache.tools.ant.util.FileUtils",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-116",
+          "source": "org.apache.tools.ant.taskdefs.Definer",
+          "target": "org.apache.tools.ant.ComponentHelper",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-117",
+          "source": "org.apache.tools.ant.types.ResourceFactory",
+          "target": "org.apache.tools.ant.types.Resource",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 5,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "6"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-118",
+          "source": "org.apache.tools.ant.types.selectors.SelectSelector",
+          "target": "org.apache.tools.ant.types.selectors.BaseSelectorContainer",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 19,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "20"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-119",
+          "source": "org.apache.tools.ant.types.selectors.SelectSelector",
+          "target": "org.apache.tools.ant.types.DataType",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-120",
+          "source": "org.apache.tools.ant.types.selectors.SelectSelector",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-121",
+          "source": "org.apache.tools.ant.types.selectors.SelectSelector",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-122",
+          "source": "org.apache.tools.ant.ProjectHelperRepository",
+          "target": "org.apache.tools.ant.helper.ProjectHelper2",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": true,
+            "cyclePathIndex": 30,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "31"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-123",
+          "source": "org.apache.tools.ant.ProjectHelperRepository",
+          "target": "org.apache.tools.ant.types.Resource",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-124",
+          "source": "org.apache.tools.ant.taskdefs.DefBase",
+          "target": "org.apache.tools.ant.util.ClasspathUtils",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": true,
+            "cyclePathIndex": 36,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "37"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-125",
+          "source": "org.apache.tools.ant.taskdefs.DefBase",
+          "target": "org.apache.tools.ant.Task",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-126",
+          "source": "org.apache.tools.ant.taskdefs.DefBase",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-127",
+          "source": "org.apache.tools.ant.taskdefs.DefBase",
+          "target": "org.apache.tools.ant.types.Path",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-128",
+          "source": "org.apache.tools.ant.taskdefs.DefBase",
+          "target": "org.apache.tools.ant.AntClassLoader",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-129",
+          "source": "org.apache.tools.ant.taskdefs.DefBase",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-130",
+          "source": "org.apache.tools.ant.taskdefs.Get",
+          "target": "org.apache.tools.ant.Task",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-131",
+          "source": "org.apache.tools.ant.taskdefs.Get",
+          "target": "org.apache.tools.ant.util.FileUtils",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-132",
+          "source": "org.apache.tools.ant.taskdefs.Get",
+          "target": "org.apache.tools.ant.types.Mapper",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-133",
+          "source": "org.apache.tools.ant.taskdefs.Get",
+          "target": "org.apache.tools.ant.Main",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": true,
+            "cyclePathIndex": 28,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "29"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-134",
+          "source": "org.apache.tools.ant.taskdefs.Get",
+          "target": "org.apache.tools.ant.types.Resource",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-135",
+          "source": "org.apache.tools.ant.taskdefs.Get",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-136",
+          "source": "org.apache.tools.ant.taskdefs.Get",
+          "target": "org.apache.tools.ant.Location",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-137",
+          "source": "org.apache.tools.ant.taskdefs.Get",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-138",
+          "source": "org.apache.tools.ant.types.AbstractFileSet",
+          "target": "org.apache.tools.ant.types.DataType",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-139",
+          "source": "org.apache.tools.ant.types.AbstractFileSet",
+          "target": "org.apache.tools.ant.types.selectors.SelectorContainer",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": true,
+            "cyclePathIndex": 17,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "18"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-140",
+          "source": "org.apache.tools.ant.types.AbstractFileSet",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-141",
+          "source": "org.apache.tools.ant.types.AbstractFileSet",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-142",
+          "source": "org.apache.tools.ant.types.AbstractFileSet",
+          "target": "org.apache.tools.ant.types.selectors.SelectSelector",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-143",
+          "source": "org.apache.tools.ant.types.AbstractFileSet",
+          "target": "org.apache.tools.ant.types.selectors.modifiedselector.ModifiedSelector",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-144",
+          "source": "org.apache.tools.ant.types.selectors.BaseSelectorContainer",
+          "target": "org.apache.tools.ant.types.selectors.SelectorContainer",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-145",
+          "source": "org.apache.tools.ant.types.selectors.BaseSelectorContainer",
+          "target": "org.apache.tools.ant.types.DataType",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-146",
+          "source": "org.apache.tools.ant.types.selectors.BaseSelectorContainer",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-147",
+          "source": "org.apache.tools.ant.types.selectors.BaseSelectorContainer",
+          "target": "org.apache.tools.ant.types.selectors.SelectSelector",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-148",
+          "source": "org.apache.tools.ant.types.selectors.BaseSelectorContainer",
+          "target": "org.apache.tools.ant.types.selectors.modifiedselector.ModifiedSelector",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": true,
+            "cyclePathIndex": 20,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "21"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-149",
+          "source": "org.apache.tools.ant.helper.ProjectHelper2",
+          "target": "org.apache.tools.ant.util.FileUtils",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-150",
+          "source": "org.apache.tools.ant.helper.ProjectHelper2",
+          "target": "org.apache.tools.ant.types.Resource",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-151",
+          "source": "org.apache.tools.ant.helper.ProjectHelper2",
+          "target": "org.apache.tools.ant.UnknownElement",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": true,
+            "cyclePathIndex": 31,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "32"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-152",
+          "source": "org.apache.tools.ant.helper.ProjectHelper2",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-153",
+          "source": "org.apache.tools.ant.helper.ProjectHelper2",
+          "target": "org.apache.tools.ant.Target",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-154",
+          "source": "org.apache.tools.ant.helper.ProjectHelper2",
+          "target": "org.apache.tools.ant.Task",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-155",
+          "source": "org.apache.tools.ant.helper.ProjectHelper2",
+          "target": "org.apache.tools.ant.Location",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-156",
+          "source": "org.apache.tools.ant.taskdefs.condition.Http",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-157",
+          "source": "org.apache.tools.ant.taskdefs.condition.Http",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-158",
+          "source": "org.apache.tools.ant.taskdefs.condition.Http",
+          "target": "org.apache.tools.ant.taskdefs.Get",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": true,
+            "cyclePathIndex": 27,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "28"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-159",
+          "source": "org.apache.tools.ant.UnknownElement",
+          "target": "org.apache.tools.ant.Task",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-160",
+          "source": "org.apache.tools.ant.UnknownElement",
+          "target": "org.apache.tools.ant.ComponentHelper",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 32,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "33"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-161",
+          "source": "org.apache.tools.ant.UnknownElement",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-162",
+          "source": "org.apache.tools.ant.UnknownElement",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-163",
+          "source": "org.apache.tools.ant.UnknownElement",
+          "target": "org.apache.tools.ant.Target",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-164",
+          "source": "org.apache.tools.ant.UnknownElement",
+          "target": "org.apache.tools.ant.IntrospectionHelper",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-165",
+          "source": "org.apache.tools.ant.UnknownElement",
+          "target": "org.apache.tools.ant.Location",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-166",
+          "source": "org.apache.tools.ant.types.PropertySet",
+          "target": "org.apache.tools.ant.types.DataType",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-167",
+          "source": "org.apache.tools.ant.types.PropertySet",
+          "target": "org.apache.tools.ant.types.Mapper",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 13,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "14"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-168",
+          "source": "org.apache.tools.ant.types.PropertySet",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-169",
+          "source": "org.apache.tools.ant.types.PropertySet",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-170",
+          "source": "org.apache.tools.ant.types.PropertySet",
+          "target": "org.apache.tools.ant.types.Resource",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-171",
+          "source": "org.apache.tools.ant.taskdefs.Typedef",
+          "target": "org.apache.tools.ant.taskdefs.Definer",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": true,
+            "cyclePathIndex": 34,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "35"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-172",
+          "source": "org.apache.tools.ant.Target",
+          "target": "org.apache.tools.ant.Location",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-173",
+          "source": "org.apache.tools.ant.Target",
+          "target": "org.apache.tools.ant.Project",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-174",
+          "source": "org.apache.tools.ant.Target",
+          "target": "org.apache.tools.ant.Task",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-175",
+          "source": "org.apache.tools.ant.Target",
+          "target": "org.apache.tools.ant.taskdefs.condition.And",
+          "label": "cycle_path",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": true,
+            "cyclePathIndex": 24,
+            "weight": 8,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "targetArrowColor": "#c0392b",
+            "stepLabel": "25"
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-176",
+          "source": "org.apache.tools.ant.Target",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "calls_inner_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "cycle-1145-calls-177",
+          "source": "org.apache.tools.ant.Target",
+          "target": "org.apache.tools.ant.taskdefs.condition.ConditionBase",
+          "label": "calls_cross_package",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-org-apache-tools-ant-SubBuildListener",
+          "source": "org.apache.tools.ant",
+          "target": "org.apache.tools.ant.SubBuildListener",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-types-org-apache-tools-ant-types-Mapper",
+          "source": "org.apache.tools.ant.types",
+          "target": "org.apache.tools.ant.types.Mapper",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-org-apache-tools-ant-AntClassLoader",
+          "source": "org.apache.tools.ant",
+          "target": "org.apache.tools.ant.AntClassLoader",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-org-apache-tools-ant-Task",
+          "source": "org.apache.tools.ant",
+          "target": "org.apache.tools.ant.Task",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-org-apache-tools-ant-Location",
+          "source": "org.apache.tools.ant",
+          "target": "org.apache.tools.ant.Location",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-types-org-apache-tools-ant-types-FilterSetCollection",
+          "source": "org.apache.tools.ant.types",
+          "target": "org.apache.tools.ant.types.FilterSetCollection",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-util-org-apache-tools-ant-util-ClasspathUtils",
+          "source": "org.apache.tools.ant.util",
+          "target": "org.apache.tools.ant.util.ClasspathUtils",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-types-org-apache-tools-ant-types-Path",
+          "source": "org.apache.tools.ant.types",
+          "target": "org.apache.tools.ant.types.Path",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-taskdefs-condition-org-apache-tools-ant-taskdefs-condition-And",
+          "source": "org.apache.tools.ant.taskdefs.condition",
+          "target": "org.apache.tools.ant.taskdefs.condition.And",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-types-org-apache-tools-ant-types-FilterSet",
+          "source": "org.apache.tools.ant.types",
+          "target": "org.apache.tools.ant.types.FilterSet",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-types-selectors-modifiedselector-org-apache-tools-ant-types-selectors-modifiedselector-ModifiedSelector",
+          "source": "org.apache.tools.ant.types.selectors.modifiedselector",
+          "target": "org.apache.tools.ant.types.selectors.modifiedselector.ModifiedSelector",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-org-apache-tools-ant-IntrospectionHelper",
+          "source": "org.apache.tools.ant",
+          "target": "org.apache.tools.ant.IntrospectionHelper",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-taskdefs-condition-org-apache-tools-ant-taskdefs-condition-ConditionBase",
+          "source": "org.apache.tools.ant.taskdefs.condition",
+          "target": "org.apache.tools.ant.taskdefs.condition.ConditionBase",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-types-selectors-org-apache-tools-ant-types-selectors-SelectorContainer",
+          "source": "org.apache.tools.ant.types.selectors",
+          "target": "org.apache.tools.ant.types.selectors.SelectorContainer",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-types-org-apache-tools-ant-types-FileSet",
+          "source": "org.apache.tools.ant.types",
+          "target": "org.apache.tools.ant.types.FileSet",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-org-apache-tools-ant-Project",
+          "source": "org.apache.tools.ant",
+          "target": "org.apache.tools.ant.Project",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-org-apache-tools-ant-Main",
+          "source": "org.apache.tools.ant",
+          "target": "org.apache.tools.ant.Main",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-org-apache-tools-ant-ProjectComponent",
+          "source": "org.apache.tools.ant",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-types-org-apache-tools-ant-types-DataType",
+          "source": "org.apache.tools.ant.types",
+          "target": "org.apache.tools.ant.types.DataType",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-util-org-apache-tools-ant-util-FileUtils",
+          "source": "org.apache.tools.ant.util",
+          "target": "org.apache.tools.ant.util.FileUtils",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-types-org-apache-tools-ant-types-Resource",
+          "source": "org.apache.tools.ant.types",
+          "target": "org.apache.tools.ant.types.Resource",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-org-apache-tools-ant-ComponentHelper",
+          "source": "org.apache.tools.ant",
+          "target": "org.apache.tools.ant.ComponentHelper",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-org-apache-tools-ant-BuildListener",
+          "source": "org.apache.tools.ant",
+          "target": "org.apache.tools.ant.BuildListener",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-org-apache-tools-ant-BuildEvent",
+          "source": "org.apache.tools.ant",
+          "target": "org.apache.tools.ant.BuildEvent",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-taskdefs-org-apache-tools-ant-taskdefs-Definer",
+          "source": "org.apache.tools.ant.taskdefs",
+          "target": "org.apache.tools.ant.taskdefs.Definer",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-types-org-apache-tools-ant-types-ResourceFactory",
+          "source": "org.apache.tools.ant.types",
+          "target": "org.apache.tools.ant.types.ResourceFactory",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-types-selectors-org-apache-tools-ant-types-selectors-SelectSelector",
+          "source": "org.apache.tools.ant.types.selectors",
+          "target": "org.apache.tools.ant.types.selectors.SelectSelector",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-org-apache-tools-ant-ProjectHelperRepository",
+          "source": "org.apache.tools.ant",
+          "target": "org.apache.tools.ant.ProjectHelperRepository",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-taskdefs-org-apache-tools-ant-taskdefs-DefBase",
+          "source": "org.apache.tools.ant.taskdefs",
+          "target": "org.apache.tools.ant.taskdefs.DefBase",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-taskdefs-org-apache-tools-ant-taskdefs-Get",
+          "source": "org.apache.tools.ant.taskdefs",
+          "target": "org.apache.tools.ant.taskdefs.Get",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-types-org-apache-tools-ant-types-AbstractFileSet",
+          "source": "org.apache.tools.ant.types",
+          "target": "org.apache.tools.ant.types.AbstractFileSet",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-types-selectors-org-apache-tools-ant-types-selectors-BaseSelectorContainer",
+          "source": "org.apache.tools.ant.types.selectors",
+          "target": "org.apache.tools.ant.types.selectors.BaseSelectorContainer",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-helper-org-apache-tools-ant-helper-ProjectHelper2",
+          "source": "org.apache.tools.ant.helper",
+          "target": "org.apache.tools.ant.helper.ProjectHelper2",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-taskdefs-condition-org-apache-tools-ant-taskdefs-condition-Http",
+          "source": "org.apache.tools.ant.taskdefs.condition",
+          "target": "org.apache.tools.ant.taskdefs.condition.Http",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-org-apache-tools-ant-UnknownElement",
+          "source": "org.apache.tools.ant",
+          "target": "org.apache.tools.ant.UnknownElement",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-types-org-apache-tools-ant-types-PropertySet",
+          "source": "org.apache.tools.ant.types",
+          "target": "org.apache.tools.ant.types.PropertySet",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-taskdefs-org-apache-tools-ant-taskdefs-Typedef",
+          "source": "org.apache.tools.ant.taskdefs",
+          "target": "org.apache.tools.ant.taskdefs.Typedef",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-org-apache-tools-ant-Target",
+          "source": "org.apache.tools.ant",
+          "target": "org.apache.tools.ant.Target",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-org-apache",
+          "source": "org",
+          "target": "org.apache",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-org-apache-tools",
+          "source": "org.apache",
+          "target": "org.apache.tools",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-org-apache-tools-ant",
+          "source": "org.apache.tools",
+          "target": "org.apache.tools.ant",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-org-apache-tools-ant-helper",
+          "source": "org.apache.tools.ant",
+          "target": "org.apache.tools.ant.helper",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-org-apache-tools-ant-taskdefs",
+          "source": "org.apache.tools.ant",
+          "target": "org.apache.tools.ant.taskdefs",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-taskdefs-org-apache-tools-ant-taskdefs-condition",
+          "source": "org.apache.tools.ant.taskdefs",
+          "target": "org.apache.tools.ant.taskdefs.condition",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-org-apache-tools-ant-types",
+          "source": "org.apache.tools.ant",
+          "target": "org.apache.tools.ant.types",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-types-org-apache-tools-ant-types-selectors",
+          "source": "org.apache.tools.ant.types",
+          "target": "org.apache.tools.ant.types.selectors",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-types-selectors-org-apache-tools-ant-types-selectors-modifiedselector",
+          "source": "org.apache.tools.ant.types.selectors",
+          "target": "org.apache.tools.ant.types.selectors.modifiedselector",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "contains-org-apache-tools-ant-org-apache-tools-ant-util",
+          "source": "org.apache.tools.ant",
+          "target": "org.apache.tools.ant.util",
+          "label": "contains",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": false,
+            "inCyclePath": false,
+            "weight": 1
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "break-1145-rank-1",
+          "source": "org.apache.tools.ant.Project",
+          "target": "org.apache.tools.ant.types.ResourceFactory",
+          "label": "break_rank_1",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": true,
+            "cyclePathIndex": 4,
+            "weight": 20,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "lineColor": "#27ae60",
+            "targetArrowColor": "#27ae60",
+            "arrowScale": 2.0
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "break-1145-rank-2",
+          "source": "org.apache.tools.ant.types.DataType",
+          "target": "org.apache.tools.ant.ProjectComponent",
+          "label": "break_rank_2",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": true,
+            "cyclePathIndex": 7,
+            "weight": 18,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "lineColor": "#2980b9",
+            "targetArrowColor": "#2980b9",
+            "arrowScale": 2.0
+          }
+        }
+      },
+      {
+        "data": {
+          "id": "break-1145-rank-3",
+          "source": "org.apache.tools.ant.Location",
+          "target": "org.apache.tools.ant.util.FileUtils",
+          "label": "break_rank_3",
+          "properties": {
+            "metaSrc": "cycle-extraction",
+            "crossPackage": true,
+            "inCyclePath": true,
+            "cyclePathIndex": 9,
+            "weight": 16,
+            "directed": true,
+            "targetArrowShape": "triangle",
+            "targetArrowFill": "filled",
+            "lineColor": "#8e44ad",
+            "targetArrowColor": "#8e44ad",
+            "arrowScale": 2.0
+          }
+        }
+      }
+    ]
+  }
+}
